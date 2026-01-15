@@ -1,0 +1,1 @@
+    What I did is solve it backwards because it’s easier to know how much energy I need before each building. If I want to have enough energy after jumping a building, the minimum energy before it is ceil((nextEnergy + height) / 2), so I keep updating that from the last building to the first. I used BigInt since the energy can get very large and normal integers might overflow.

@@ -1,0 +1,1 @@
+I used Dijkstra’s algorithm because the graph has positive weights and we need the shortest distance from one starting node to all others. I stored the graph using an adjacency list and used a priority queue (min-heap) so I always process the node with the smallest current distance first. If a node cannot be reached, I return -1 for that node.
